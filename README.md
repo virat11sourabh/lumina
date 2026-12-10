@@ -9,9 +9,10 @@ Private, offline Android gallery with an encrypted Vault. No account, no cloud, 
 This link is permanent: it always serves the newest release.
 
 - Android 8.0 (API 26) or newer
-- Signed release APK
+- Signed release APK · package `com.sourabh.lumina`
 - Size: 3.29 MB
 - SHA-256 (v1.0.0): `DDB06BD1FEBC7CD14FF59A91704A07D5814D816F7777C4A3F284752CE501EB00`
+- Signing certificate SHA-256: `18a823b10ecdd2f8660f1c2f6d17a1edf9546894845a1ca1b30cd7b64a202024`
 
 ## Install
 
@@ -32,12 +33,13 @@ This link is permanent: it always serves the newest release.
 - Vault files are encrypted on-device and excluded from Android backup.
 - The Vault key never leaves the Android Keystore and is bound to this app installation.
 - Uninstalling the app or clearing its data destroys the Vault key.
-- Always update with an APK signed by the same key; this repository uses one permanent signing key.
+- Always update with an APK signed by the same key; this project uses one permanent signing key.
 
 ## Verify
 
 ```
 SHA-256: DDB06BD1FEBC7CD14FF59A91704A07D5814D816F7777C4A3F284752CE501EB00
+Signing certificate SHA-256: 18a823b10ecdd2f8660f1c2f6d17a1edf9546894845a1ca1b30cd7b64a202024
 ```
 
-Compare with `Get-FileHash Lumina.apk -Algorithm SHA256` (Windows) or `sha256sum Lumina.apk` (Linux/macOS).
+Compare the APK hash with `Get-FileHash Lumina.apk -Algorithm SHA256` (Windows) or `sha256sum Lumina.apk` (Linux/macOS).
