@@ -10,11 +10,11 @@ Private, offline Android gallery with an encrypted Vault. No cloud account requi
 
 This link is permanent: it always serves the newest release.
 
-- **Current version:** 1.2.0
+- **Current version:** 1.2.1
 - Android 8.0 (API 26) or newer
 - Signed release APK · package `com.sourabh.lumina`
 - Size: 3.3 MB
-- SHA-256 (1.2.0): `97BE0B29D8C32E8FB2CB6A972CF77F746AF24848FBBE05C55E961FBC07922F04`
+- SHA-256 (1.2.1): `F2C4C51FD0D78422DD82D846243002422578EA4D9B95DB171E7029879006D38A`
 - Signing certificate SHA-256: `18a823b10ecdd2f8660f1c2f6d17a1edf9546894845a1ca1b30cd7b64a202024`
 
 ## Install
@@ -24,12 +24,12 @@ This link is permanent: it always serves the newest release.
 3. Open the file and allow installs from your browser when Android asks.
 4. Future versions install over the existing app. Photos, settings, and the Vault stay in place.
 
-## What's new in 1.2.0
+## What's new in 1.2.1
 
-- **In-app updates:** open **Settings → App updates**, tap **Check**, download the new release, and install it without leaving Lumina.
-- Downloads are verified against the SHA-256 in the release notes and must be signed with the same key before Android's installer opens.
-- Update checks happen only when you tap **Check**. There are no background pings.
-- Includes 1.1.0: the **"Developed by Sourabh ❤️"** credit and the optional local Gmail / mobile sign-in.
+- **PIN entry now matches your PIN.** A 4-digit PIN shows 4 dots and unlocks after 4 digits; a 6-digit PIN shows 6 and unlocks after 6.
+- Creating or changing a PIN now lets you choose **4 digits** or **6 digits** up front, and only accepts that many.
+- Existing PINs keep working; Lumina remembers the length after the first unlock.
+- Includes 1.2.0's **in-app updates** (Settings → App updates → Check) and 1.1.0's **"Developed by Sourabh ❤️"** credit and optional local Gmail / mobile sign-in.
 
 ## Highlights
 
@@ -51,7 +51,7 @@ This link is permanent: it always serves the newest release.
 ## Verify
 
 ```
-SHA-256: 97BE0B29D8C32E8FB2CB6A972CF77F746AF24848FBBE05C55E961FBC07922F04
+SHA-256: F2C4C51FD0D78422DD82D846243002422578EA4D9B95DB171E7029879006D38A
 Signing certificate SHA-256: 18a823b10ecdd2f8660f1c2f6d17a1edf9546894845a1ca1b30cd7b64a202024
 ```
 
