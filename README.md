@@ -2,7 +2,7 @@
 
 **Developed by Sourabh ❤️**
 
-Private, offline Android gallery with an encrypted Vault. No cloud account required, no cloud upload, no ads, no subscription.
+Private, offline Android gallery with a modern **Aurora** design, on-device AI shortcuts, an offline Places map, and an encrypted Vault. No cloud account required, no cloud upload, no ads, no subscription.
 
 ## Download
 
@@ -10,11 +10,11 @@ Private, offline Android gallery with an encrypted Vault. No cloud account requi
 
 This link is permanent: it always serves the newest release.
 
-- **Current version:** 1.2.1
+- **Current version:** 1.2.2
 - Android 8.0 (API 26) or newer
 - Signed release APK · package `com.sourabh.lumina`
-- Size: 3.3 MB
-- SHA-256 (1.2.1): `F2C4C51FD0D78422DD82D846243002422578EA4D9B95DB171E7029879006D38A`
+- Size: 3.5 MB
+- SHA-256 (1.2.2): `69D415E07F10E62AAFA33EF72B8F81CF440FB77DF3B02BAB5CA1E291FDD02815`
 - Signing certificate SHA-256: `18a823b10ecdd2f8660f1c2f6d17a1edf9546894845a1ca1b30cd7b64a202024`
 
 ## Install
@@ -24,19 +24,22 @@ This link is permanent: it always serves the newest release.
 3. Open the file and allow installs from your browser when Android asks.
 4. Future versions install over the existing app. Photos, settings, and the Vault stay in place.
 
-## What's new in 1.2.1
+## What's new in 1.2.2
 
-- **PIN entry now matches your PIN.** A 4-digit PIN shows 4 dots and unlocks after 4 digits; a 6-digit PIN shows 6 and unlocks after 6.
-- Creating or changing a PIN now lets you choose **4 digits** or **6 digits** up front, and only accepts that many.
-- Existing PINs keep working; Lumina remembers the length after the first unlock.
-- Includes 1.2.0's **in-app updates** (Settings → App updates → Check) and 1.1.0's **"Developed by Sourabh ❤️"** credit and optional local Gmail / mobile sign-in.
+- **Brand-new Aurora look:** deep cosmic dark and pearl light themes, Sora typography, animated aurora background, colour-rich glass cards and gradient buttons, and a floating five-tab dock (Photos, Albums, Places, Vault, Settings).
+- **On-device AI shortcuts:** Best picks, On this day, Screenshots, Top videos, and Places map — all computed on your phone, with no server involved.
+- **New Places map:** geotagged photos appear as pins on a bundled offline world map with city names. Tap "Find me" to sort places by distance; tap "Allow photo GPS" once so Android shares the GPS tags already inside your photos.
+- **Smarter search:** quick suggestion chips and keywords like video, screenshot, favorite, located, and year or month.
+- Includes all 1.2.1 PIN-length fixes and 1.2.0 in-app updates (Settings → App updates → Check).
 
 ## Highlights
 
-- **Modern gallery:** Material 3 interface, date-grouped photos and videos, albums, search, favorites, zoom, and a video player.
+- **Modern gallery:** Aurora design in cosmic dark or pearl light, date-grouped photos and videos, albums, smart search, favorites, zoom, and a video player.
+- **On-device AI shortcuts:** Best picks, On this day, Screenshots, Top videos, and Places map keep your library organized without any cloud processing.
+- **Places without the cloud:** photo GPS tags are read only on your device and matched against an offline map and city list bundled in the app. "Find me" uses approximate location only when you tap it, keeps it in memory for that session, and never stores or sends it.
 - **Encrypted Vault:** AES-256-GCM with keys held in the Android Keystore, PIN + biometrics, recovery code, and auto-lock.
 - **Optional local profile:** sign in with a Gmail address or mobile number. It is stored only on this device, is not verified, and nothing is sent anywhere.
-- **Private by design:** your photos and videos are never uploaded. The only network request is an update check you start — no analytics, no cloud account, no cloud upload.
+- **Private by design:** your photos and videos are never uploaded. The only network request is an update check you start — no map downloads, no geocoding requests, no analytics, no cloud account, no cloud upload.
 - **Expandable libraries:** link SD cards, USB drives, or locally synced cloud folders. Lumina imposes no storage quota; capacity is whatever your device or linked storage provides.
 
 ## Security notes
@@ -47,11 +50,13 @@ This link is permanent: it always serves the newest release.
 - Always update with an APK signed by the same key; this project uses one permanent signing key.
 - The updater checks the download's SHA-256 and signing certificate before opening Android's installer.
 - The optional Gmail/mobile profile is **not authentication**. It cannot contact Google or send an SMS. The profile is local metadata only and can be removed with Sign out.
+- Places reads photo GPS tags on-device after you tap "Allow photo GPS". "Find me" uses approximate location only while you use it, keeps it in memory for the session, and never saves or transmits it.
+- The offline world map shape data and city list are bundled with the APK; Places makes no map or geocoding network requests.
 
 ## Verify
 
 ```
-SHA-256: F2C4C51FD0D78422DD82D846243002422578EA4D9B95DB171E7029879006D38A
+SHA-256: 69D415E07F10E62AAFA33EF72B8F81CF440FB77DF3B02BAB5CA1E291FDD02815
 Signing certificate SHA-256: 18a823b10ecdd2f8660f1c2f6d17a1edf9546894845a1ca1b30cd7b64a202024
 ```
 
